@@ -7,6 +7,6 @@
 <h2 align="left">About me</h2>
 
 ###
-<p>📚 I'm currently learning Java, PHP and Dart/Flutter</p>
+<p>📚 I'm currently learning Java, JS/TS and Dart/Flutter</p>
 
 ###
