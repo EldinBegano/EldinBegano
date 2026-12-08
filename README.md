@@ -7,6 +7,6 @@
 <h2 align="left">About me</h2>
 
 ###
-<p>📚 I'm currently learning Java, JS/TS, Angular and VUE and Go</p>
+<p>📚 I'm currently learning Java, JS/TS, Angular, VUE and Go</p>
 
 ###
